@@ -19,19 +19,19 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I am a **Software Developer** with a strong foundation in **Computer Science and Engineering**, specializing in building **responsive, user-focused, and scalable web applications**. I enjoy working with modern frontend technologies and continuously improving my skills to grow into a **full-stack web developer**.
+I am a **Software Developer** with a strong foundation in **Computer Science and Engineering**, focused on building **responsive, scalable, and user-centric web applications**. I work primarily with modern frontend technologies and continuously enhance my technical skills to grow into a **Full-Stack Developer**.
 
-- 🎓 Diploma in Computer Engineering — **Jamia Millia Islamia**
-- 🎓 Pursuing **B.Tech in Computer Science Engineering**
-- 💼 Experience through **real-world projects and freelance work**
-- 🌱 Currently learning **Node.js, MongoDB, and AWS (Basics)**
-- 🎯 Career goal: **Frontend / Full-Stack Developer role in a reputed organization**
+- Diploma in Computer Engineering — **Jamia Millia Islamia**
+- Pursuing **B.Tech in Computer Science Engineering**
+- Practical experience through **real-world projects and freelance development**
+- Currently expanding backend and cloud knowledge with **Node.js, MongoDB, and AWS (Basics)**
+- Career objective: **Frontend / Full-Stack Developer role in a reputed organization**
 
 ---
 
-## 🛠️ Tech Stack
+## Technical Skills
 
 ### Frontend
 <p>
@@ -43,41 +43,41 @@ I am a **Software Developer** with a strong foundation in **Computer Science and
   <img src="https://skillicons.dev/icons?i=nodejs,mongodb" />
 </p>
 
-### Tools
+### Tools & Platforms
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,wordpress" />
 </p>
 
 ---
 
-## 📌 Projects
+## Projects
 
-### 🔹 FixxBuddy – Service Booking Platform
+### FixxBuddy – Service Booking Platform
 A service-based digital platform connecting customers with trusted household and commercial service providers.
-- Developed responsive user interfaces using **React.js**
-- Implemented clean UI layouts with focus on performance and usability
+- Developed responsive frontend components using **React.js**
+- Implemented clean and scalable UI layouts with a focus on usability and performance
 
-### 🔹 Personal Portfolio Website
-A modern portfolio website showcasing projects, skills, and experience.
+### Personal Portfolio Website
+A personal portfolio website showcasing technical skills, projects, and experience.
 - Built using **React.js**
-- Fully responsive and cross-browser compatible
+- Designed for responsiveness and cross-browser compatibility
 
-### 🔹 Study-Abroad Consultancy Website
-- Contributed to frontend layout development and UI improvements
-- Assisted with CRM integration planning and deployment support
-
----
-
-## 📈 Currently Working On
-- Improving React component architecture and performance
-- Learning backend development with Node.js and MongoDB
-- Exploring REST APIs and cloud fundamentals
+### Study-Abroad Consultancy Website
+- Contributed to frontend layout development and UI enhancements
+- Supported CRM integration planning and deployment coordination
 
 ---
 
-## 📊 GitHub Stats
+## Currently Working On
+- Enhancing React component structure and performance optimization
+- Developing backend fundamentals using Node.js and MongoDB
+- Exploring RESTful APIs and cloud fundamentals
+
+---
+
+## GitHub Statistics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zakirsameerk6&show_icons=true&theme=default&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=zakirsameerk6&show_icons=true&hide_border=true" />
 </p>
 
 <p align="center">
@@ -86,7 +86,7 @@ A modern portfolio website showcasing projects, skills, and experience.
 
 ---
 
-## 📫 Contact
+## Contact
 
 - **LinkedIn:** https://www.linkedin.com/in/zakirsameerk6  
 - **Portfolio:** https://zakirsameerk6.github.io/zakir-portfolio/  
@@ -95,7 +95,7 @@ A modern portfolio website showcasing projects, skills, and experience.
 ---
 
 <p align="center">
-  ⭐ Thank you for visiting my GitHub profile. I’m open to collaboration, learning opportunities, and professional roles.
+  Thank you for visiting my GitHub profile. I am open to collaboration, learning opportunities, and professional roles.
 </p>
 
 <!-- Footer -->
