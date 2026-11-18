@@ -103,7 +103,7 @@ Personal portfolio showcasing projects, technical skills, and professional exper
 - Clean Design
 
 Visit:
-https://zakirsameerk6.github.io/zakir-portfolio/
+zakirportfolio.vercel.app
 
 ---
 
