@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/zakirsameerk6" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://zakirsameerk6.github.io/zakir-portfolio/" target="_blank">
+  <a href="zakirportfolio.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white"/>
   </a>
   <a href="mailto:zakirsameerk6@gmail.com">
