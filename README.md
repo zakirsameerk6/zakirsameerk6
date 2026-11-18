@@ -1,161 +1,281 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=200&section=header&text=Mohd%20Zakir&fontSize=40&fontColor=ffffff&animation=fadeIn" />
-</p>
+# 👋 Hi, I'm Mohd Zakir
 
-<h2 align="center">Software Developer | Frontend Developer | Aspiring Full-Stack Developer</h2>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=200&section=header&text=Mohd%20Zakir&fontSize=40&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0A66C2\&height=200\&section=header\&text=Mohd%20Zakir\&fontSize=40\&fontColor=ffffff\&animation=fadeIn)" />
+\</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/zakirsameerk6" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="zakirportfolio.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white"/>
-  </a>
-  <a href="mailto:zakirsameerk6@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+\<h2 align="center">MBA (IT & Marketing) | Full Stack Developer | AI Trainer | Business & Data Analytics Enthusiast\</h2>
 
----
-
-# 👋 About Me
-
-Hi, I'm **Mohd Zakir**, a passionate **Software Developer** with a completed **Bachelor of Technology (B.Tech) in Computer Science Engineering** and a **Diploma in Computer Engineering** from **Jamia Millia Islamia**.
-
-I enjoy building responsive, scalable, and user-friendly web applications using modern technologies. My primary expertise is in frontend development, and I'm continuously expanding my knowledge of backend development and cloud technologies to become a Full-Stack Developer.
-
-### Highlights
-
-- 🎓 B.Tech in Computer Science Engineering - BBDIT (Ghaziabad)
-- 🎓 Diploma in Computer Engineering – Jamia Millia Islamia
-- 💻 Software Developer with hands-on project experience
-- ⚛️ React.js Developer
-- 🌱 Currently learning Node.js, MongoDB, Express.js & AWS
-- 🤝 Open to Frontend, React.js & Full-Stack opportunities
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/zakirsameerk6](https://www.linkedin.com/in/zakirsameerk6)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://zakirportfolio.vercel.app/](https://zakirportfolio.vercel.app/)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:zakirsameerk6\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-# 💻 Tech Stack
+## 👨‍💻 About Me
 
-### Frontend
+Hi, I'm **Mohd Zakir**, a Computer Science Engineering graduate with a technical background in Full Stack Development, currently pursuing an **MBA in Information Technology & Marketing**.
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap" />
-</p>
+I have professional experience in AI training and content-related workflows, along with hands-on experience developing web applications and business-oriented technology solutions.
 
-### Backend
+My experience combines software development, AI data annotation, model evaluation, quality assurance, and content creation. I am also developing my expertise in Business Analytics, Digital Marketing, Market Research, and Business Development.
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-</p>
+I enjoy understanding how technology solves business problems and how data, AI, and digital strategies can improve business performance.
 
-### Tools
+### 🎯 Professional Highlights
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,wordpress,postman" />
-</p>
+- 🎓 MBA in Information Technology & Marketing – Pursuing
+- 🎓 B.Tech in Computer Science Engineering – BBDIT, Ghaziabad
+- 🎓 Diploma in Computer Engineering – Jamia Millia Islamia, Delhi
+- 🤖 AI Trainer / Content Writer – Mindtel Global Pvt. Ltd. (Client: Innodata)
+- 💻 Full Stack Development experience through projects and freelance work
+- 📊 Knowledge of Business Analytics and Data Analysis
+- 📈 Google Digital Marketing Certification
+- 🌐 Experience developing responsive web applications and administrative platforms
 
 ---
 
-# 🚀 Projects
+## 💼 Professional Experience
 
-## 🔹 FixxBuddy – Service Booking Platform
+### 🤖 AI Trainer / Content Writer
 
-A modern web platform that connects customers with verified service professionals.
+**Mindtel Global Pvt. Ltd. | Client: Innodata**
 
-**Features**
-- Responsive UI using React.js
-- Service booking workflow
-- Customer & Admin modules
-- Clean reusable components
-- Mobile-friendly interface
+*January 2026 – Present*
 
-**Tech Stack**
+**Key Responsibilities & Experience:**
+
+- Working on AI training and data annotation workflows.
+- Evaluating AI-generated responses for accuracy and quality.
+- Performing content review and quality checks.
+- Following project guidelines and evaluation criteria.
+- Supporting AI model improvement through structured feedback.
+- Working with data quality, content accuracy, and evaluation processes.
+
+### 💻 Freelance Full Stack Developer
+
+**FixxBuddy – Service Booking Platform**
+
+**Project Contributions:**
+
+- Developed and worked on web application features.
+- Worked on service and sub-service management modules.
+- Contributed to customer and administrative management modules.
+- Worked on complaint management workflows.
+- Integrated frontend components with application functionality.
+- Focused on responsive design and user experience.
+
+---
+
+## 💻 Technical Skills
+
+### Frontend Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap](https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap)" />
+\</p>
+
 - React.js
 - JavaScript
+- HTML5 & CSS3
 - Tailwind CSS
 - Bootstrap
-- Visit:
-  https://www.fixxbuddy.com/
----
+- Responsive Web Design
 
-## 🔹 Study Abroad Consultancy Website
+### Backend Development
 
-A consultancy platform designed to streamline student inquiries and CRM workflows.
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,python](https://skillicons.dev/icons?i=nodejs,express,mongodb,python)" />
+\</p>
 
-**Highlights**
-- Responsive frontend
-- CRM integration planning
-- User-friendly interface
-- Optimized layouts
-
----
-
-## 🔹 Portfolio Website
-
-Personal portfolio showcasing projects, technical skills, and professional experience.
-
-**Features**
-- Modern React UI
-- Fully Responsive
-- Fast Performance
-- Clean Design
-
-Visit:
-zakirportfolio.vercel.app
-
----
-
-# 🌱 Currently Learning
-
+- Python
 - Node.js
 - Express.js
 - MongoDB
-- REST APIs
-- AWS Basics
+- FastAPI
+- REST API Integration
+
+### AI & Data Technologies
+
+- AI Training Workflows
+- Data Annotation
+- AI Response Evaluation
+- Quality Assurance
+- Python
+- Scikit-learn
+- PyMuPDF
+- Data Analysis Fundamentals
+
+### Tools & Platforms
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,wordpress,postman](https://skillicons.dev/icons?i=git,github,vscode,wordpress,postman)" />
+\</p>
+
+- Git & GitHub
+- VS Code
+- Postman
+- WordPress
+- Vercel
+- Render
+
+---
+
+## 📊 Business & Management Skills
+
+### Business Analytics
+
+- Data Analysis
+- Business Requirements Analysis
+- Business Research
+- Reporting & Documentation
+- Data-Driven Decision-Making
+
+### Marketing & Business Development
+
+- Digital Marketing
+- Market Research
+- Marketing Analytics
+- Lead Generation Fundamentals
+- Customer Acquisition Concepts
+- Client Communication
+- Business Development Fundamentals
+- IT Services & Technology Understanding
+
+### Professional Skills
+
+- Analytical Thinking
+- Problem Solving
+- Communication
+- Team Collaboration
+- Adaptability
+- Attention to Detail
+
+---
+
+## 🚀 Featured Projects
+
+### 1. FixxBuddy – Service Booking Platform
+
+A service-booking platform designed to connect customers with service professionals.
+
+**Key Features:**
+
+- Service and Sub-Service Management
+- Customer Management
+- Admin Dashboard
+- Complaint Management
+- Service Booking Workflows
+- Responsive User Interface
+
+**Technologies:** React.js, JavaScript, HTML5, CSS3, REST APIs
+
+Website: [https://www.fixxbuddy.com/](https://www.fixxbuddy.com/)
+
+### 2. CareerMatch AI – Resume Analyzer
+
+An AI-powered resume analysis and job-matching application.
+
+**Key Features:**
+
+- Resume PDF Processing
+- Resume Analysis
+- Skill Extraction
+- Job Matching
+- Career Insights
+
+**Technologies:** Python, React.js, FastAPI, Scikit-learn, PyMuPDF, Tailwind CSS
+
+### 3. QR Ordering System – Multi-Shop SaaS
+
+A QR-based restaurant ordering platform with separate customer, shop admin, and super admin modules.
+
+**Key Features:**
+
+- QR-Based Table Identification
+- Digital Food Ordering
+- Order Management
+- Shop Admin Dashboard
+- Super Admin Management
+- Multi-Shop Functionality
+
+**Technologies:** React.js, JavaScript, Tailwind CSS, REST APIs
+
+### 4. Study Abroad Consultancy Website
+
+A responsive consultancy website designed to simplify student inquiries and improve the user experience.
+
+**Key Features:**
+
+- Responsive Website Design
+- Student Inquiry Workflow
+- User-Friendly Interface
+- CRM Workflow Planning
+
+---
+
+## 📜 Certifications
+
+- Google Digital Marketing Certification – Udemy (2025)
+- Front-End Web Development with JavaScript – Udemy (2024)
+- WordPress Development – Udemy (2023)
+
+---
+
+## 🌱 Currently Learning & Improving
+
+- Business Analytics
+- Advanced Excel & SQL
+- Power BI
+- Python for Data Analysis
+- Marketing Analytics
+- Business Development & IT Sales
+- Node.js & Express.js
+- AWS Fundamentals
+- AI & Emerging Technologies
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=zakirsameerk6&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=zakirsameerk6\&show_icons=true\&theme=tokyonight)"/>
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zakirsameerk6&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=zakirsameerk6\&layout=compact\&theme=tokyonight)"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=zakirsameerk6&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=zakirsameerk6\&theme=tokyonight)"/>
+\</p>
+
+---
+
+## 🎯 Career Interests
+
+I am interested in opportunities where I can combine my technical background, AI experience, and MBA knowledge.
+
+- Business Development – IT Services
+- Business Analyst
+- IT Sales & B2B Sales
+- Business Analytics
+- Digital Marketing
+- Marketing Analytics
+- AI & Technology Solutions
 - Full Stack Development
 
 ---
 
-# 📊 GitHub Stats
+## 🤝 Let's Connect
 
-<p align="center">
+\<p align="center">   \<a href="mailto\:zakirsameerk6\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/zakirsameerk6](https://www.linkedin.com/in/zakirsameerk6)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://zakirportfolio.vercel.app/](https://zakirportfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/>   \</a> \</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=zakirsameerk6&show_icons=true&theme=tokyonight"/>
+\<p align="center">   ⭐ Thanks for visiting my GitHub profile!   \<br/>   Always learning, building, and exploring the intersection of Technology, AI, and Business. \</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zakirsameerk6&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=zakirsameerk6&theme=tokyonight"/>
-</p>
-
----
-
-# 🤝 Let's Connect
-
-📧 Email:
-**zakirsameerk6@gmail.com**
-
-💼 LinkedIn:
-https://www.linkedin.com/in/zakirsameerk6
-
-🌐 Portfolio:
-zakirportfolio.vercel.app
-
----
-
-<p align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-I'm always open to collaborating on exciting projects, contributing to open source, and exploring new opportunities in Frontend and Full-Stack Development.
-
-</p>
-
-<!-- Footer -->
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=120&section=footer"/>
-</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0A66C2\&height=120\&section=footer)"/> \</p>
