@@ -143,7 +143,7 @@ zakirportfolio.vercel.app
 https://www.linkedin.com/in/zakirsameerk6
 
 🌐 Portfolio:
-https://zakirsameerk6.github.io/zakir-portfolio/
+zakirportfolio.vercel.app
 
 ---
 
