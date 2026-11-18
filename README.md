@@ -1,236 +1,174 @@
-# 👋 Hi, I'm Mohd Zakir
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=200&section=header&text=Mohd%20Zakir&fontSize=40&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0A66C2\&height=200\&section=header\&text=Mohd%20Zakir\&fontSize=40\&fontColor=ffffff\&animation=fadeIn)" />
-\</p>
+<!-- ================= HEADER ================= -->
 
-\<h2 align="center">MBA (IT & Marketing) | Full Stack Developer | AI Trainer | Business & Data Analytics Enthusiast\</h2>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:6C63FF&height=220&section=header&text=Mohd%20Zakir&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/zakirsameerk6](https://www.linkedin.com/in/zakirsameerk6)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://zakirportfolio.vercel.app/](https://zakirportfolio.vercel.app/)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:zakirsameerk6\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+<h2 align="center">MBA (IT & Marketing) | Full Stack Developer | AI Trainer</h2>
+<h3 align="center">Technology • Artificial Intelligence • Business Analytics • Marketing</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/zakirsameerk6">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://zakirportfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="mailto:zakirsameerk6@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Mohd Zakir**, a Computer Science Engineering graduate with a technical background in Full Stack Development, currently pursuing an **MBA in Information Technology & Marketing**.
+Hello! I'm **Mohd Zakir**, a Computer Science Engineering graduate and currently pursuing an **MBA in Information Technology & Marketing**.
 
-I have professional experience in AI training and content-related workflows, along with hands-on experience developing web applications and business-oriented technology solutions.
+I have a technical background in Full Stack Development and professional experience in AI Training, Content Evaluation, Data Annotation, and Quality Assurance.
 
-My experience combines software development, AI data annotation, model evaluation, quality assurance, and content creation. I am also developing my expertise in Business Analytics, Digital Marketing, Market Research, and Business Development.
+I am passionate about combining technology, artificial intelligence, and business knowledge to solve real-world problems.
 
-I enjoy understanding how technology solves business problems and how data, AI, and digital strategies can improve business performance.
+My interests include Business Analytics, Digital Marketing, Market Research, IT Services, and Business Development.
 
-### 🎯 Professional Highlights
+### ✨ Quick Highlights
 
 - 🎓 MBA in Information Technology & Marketing – Pursuing
 - 🎓 B.Tech in Computer Science Engineering – BBDIT, Ghaziabad
-- 🎓 Diploma in Computer Engineering – Jamia Millia Islamia, Delhi
-- 🤖 AI Trainer / Content Writer – Mindtel Global Pvt. Ltd. (Client: Innodata)
-- 💻 Full Stack Development experience through projects and freelance work
-- 📊 Knowledge of Business Analytics and Data Analysis
-- 📈 Google Digital Marketing Certification
-- 🌐 Experience developing responsive web applications and administrative platforms
+- 🎓 Diploma in Computer Engineering – Jamia Millia Islamia
+- 🤖 AI Trainer / Content Writer – Mindtel Global (Client: Innodata)
+- 💻 Full Stack Development – Project & Freelance Experience
+- 📊 Business Analytics & Data Analysis
+- 📈 Digital Marketing & Market Research
 
 ---
 
 ## 💼 Professional Experience
 
 ### 🤖 AI Trainer / Content Writer
-
 **Mindtel Global Pvt. Ltd. | Client: Innodata**
 
-*January 2026 – Present*
+`January 2026 – Present`
 
-**Key Responsibilities & Experience:**
-
-- Working on AI training and data annotation workflows.
-- Evaluating AI-generated responses for accuracy and quality.
-- Performing content review and quality checks.
-- Following project guidelines and evaluation criteria.
-- Supporting AI model improvement through structured feedback.
-- Working with data quality, content accuracy, and evaluation processes.
+- Work on AI training and data annotation workflows.
+- Evaluate AI-generated responses for accuracy and quality.
+- Perform content review and quality assurance.
+- Follow project guidelines and evaluation criteria.
+- Provide structured feedback to support AI model improvement.
 
 ### 💻 Freelance Full Stack Developer
-
 **FixxBuddy – Service Booking Platform**
 
-**Project Contributions:**
-
-- Developed and worked on web application features.
 - Worked on service and sub-service management modules.
-- Contributed to customer and administrative management modules.
+- Contributed to customer and admin management functionality.
 - Worked on complaint management workflows.
-- Integrated frontend components with application functionality.
-- Focused on responsive design and user experience.
+- Developed responsive web application features.
+- Focused on usability and frontend integration.
 
 ---
 
-## 💻 Technical Skills
+## 🛠️ Technical Skills
 
 ### Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap](https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap)" />
-\</p>
-
-- React.js
-- JavaScript
-- HTML5 & CSS3
-- Tailwind CSS
-- Bootstrap
-- Responsive Web Design
+<p>
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap" />
+</p>
 
 ### Backend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,python](https://skillicons.dev/icons?i=nodejs,express,mongodb,python)" />
-\</p>
-
-- Python
-- Node.js
-- Express.js
-- MongoDB
-- FastAPI
-- REST API Integration
-
-### AI & Data Technologies
-
-- AI Training Workflows
-- Data Annotation
-- AI Response Evaluation
-- Quality Assurance
-- Python
-- Scikit-learn
-- PyMuPDF
-- Data Analysis Fundamentals
+<p>
+  <img src="https://skillicons.dev/icons?i=python,nodejs,express,mongodb" />
+</p>
 
 ### Tools & Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,wordpress,postman](https://skillicons.dev/icons?i=git,github,vscode,wordpress,postman)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,wordpress,postman" />
+</p>
 
-- Git & GitHub
-- VS Code
-- Postman
-- WordPress
-- Vercel
-- Render
+### AI & Data Technologies
+
+`Python` `Scikit-learn` `PyMuPDF` `FastAPI` `AI Training` `Data Annotation` `AI Evaluation` `Quality Assurance`
 
 ---
 
 ## 📊 Business & Management Skills
 
-### Business Analytics
+| Business Analytics | Marketing & Business |
+|:--|:--|
+| Data Analysis | Digital Marketing |
+| Business Research | Market Research |
+| Business Requirements Analysis | Marketing Analytics |
+| Reporting & Documentation | Business Development Fundamentals |
+| Data-Driven Decision Making | Lead Generation Fundamentals |
+| Process Optimization | IT Services Knowledge |
 
-- Data Analysis
-- Business Requirements Analysis
-- Business Research
-- Reporting & Documentation
-- Data-Driven Decision-Making
-
-### Marketing & Business Development
-
-- Digital Marketing
-- Market Research
-- Marketing Analytics
-- Lead Generation Fundamentals
-- Customer Acquisition Concepts
-- Client Communication
-- Business Development Fundamentals
-- IT Services & Technology Understanding
-
-### Professional Skills
-
-- Analytical Thinking
-- Problem Solving
-- Communication
-- Team Collaboration
-- Adaptability
-- Attention to Detail
+**Professional Skills:** Communication • Analytical Thinking • Problem Solving • Team Collaboration • Adaptability
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. FixxBuddy – Service Booking Platform
+### 01. FixxBuddy – Service Booking Platform
 
-A service-booking platform designed to connect customers with service professionals.
+A service-booking platform connecting customers with service professionals.
 
-**Key Features:**
-
-- Service and Sub-Service Management
+- Service & Sub-Service Management
 - Customer Management
 - Admin Dashboard
 - Complaint Management
-- Service Booking Workflows
-- Responsive User Interface
+- Booking Workflows
 
-**Technologies:** React.js, JavaScript, HTML5, CSS3, REST APIs
+**Tech:** React.js, JavaScript, HTML, CSS, REST APIs
 
-Website: [https://www.fixxbuddy.com/](https://www.fixxbuddy.com/)
+🌐 [Visit Website](https://www.fixxbuddy.com/)
 
-### 2. CareerMatch AI – Resume Analyzer
+### 02. CareerMatch AI – Resume Analyzer
 
-An AI-powered resume analysis and job-matching application.
-
-**Key Features:**
+An AI-powered application for resume analysis and job matching.
 
 - Resume PDF Processing
-- Resume Analysis
 - Skill Extraction
+- Resume Analysis
 - Job Matching
 - Career Insights
 
-**Technologies:** Python, React.js, FastAPI, Scikit-learn, PyMuPDF, Tailwind CSS
+**Tech:** Python, React.js, FastAPI, Scikit-learn, PyMuPDF
 
-### 3. QR Ordering System – Multi-Shop SaaS
+### 03. QR Ordering System – Multi-Shop SaaS
 
-A QR-based restaurant ordering platform with separate customer, shop admin, and super admin modules.
-
-**Key Features:**
+A QR-based restaurant ordering platform with customer, shop admin, and super admin modules.
 
 - QR-Based Table Identification
 - Digital Food Ordering
 - Order Management
 - Shop Admin Dashboard
-- Super Admin Management
-- Multi-Shop Functionality
+- Multi-Shop Management
 
-**Technologies:** React.js, JavaScript, Tailwind CSS, REST APIs
+**Tech:** React.js, JavaScript, Tailwind CSS, REST APIs
 
-### 4. Study Abroad Consultancy Website
+### 04. Study Abroad Consultancy Website
 
-A responsive consultancy website designed to simplify student inquiries and improve the user experience.
+A responsive consultancy website designed to simplify student inquiries.
 
-**Key Features:**
-
-- Responsive Website Design
+- Responsive UI
 - Student Inquiry Workflow
-- User-Friendly Interface
 - CRM Workflow Planning
+- User-Friendly Interface
 
 ---
 
 ## 📜 Certifications
 
-- Google Digital Marketing Certification – Udemy (2025)
-- Front-End Web Development with JavaScript – Udemy (2024)
-- WordPress Development – Udemy (2023)
+- 🏆 Google Digital Marketing Certification – Udemy (2025)
+- 🏆 Front-End Web Development with JavaScript – Udemy (2024)
+- 🏆 WordPress Development – Udemy (2023)
 
 ---
 
-## 🌱 Currently Learning & Improving
+## 📚 Currently Learning
 
 - Business Analytics
 - Advanced Excel & SQL
@@ -240,33 +178,29 @@ A responsive consultancy website designed to simplify student inquiries and impr
 - Business Development & IT Sales
 - Node.js & Express.js
 - AWS Fundamentals
-- AI & Emerging Technologies
 
 ---
 
-## 📊 GitHub Statistics
+## 📈 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=zakirsameerk6&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=zakirsameerk6\&show_icons=true\&theme=tokyonight)"/>
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zakirsameerk6&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=zakirsameerk6\&layout=compact\&theme=tokyonight)"/>
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zakirsameerk6&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zakirsameerk6&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=zakirsameerk6&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=zakirsameerk6\&theme=tokyonight)"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zakirsameerk6&theme=tokyonight&hide_border=true" width="70%"/>
+</p>
 
 ---
 
 ## 🎯 Career Interests
 
-I am interested in opportunities where I can combine my technical background, AI experience, and MBA knowledge.
-
 - Business Development – IT Services
 - Business Analyst
 - IT Sales & B2B Sales
 - Business Analytics
-- Digital Marketing
-- Marketing Analytics
+- Digital Marketing & Marketing Analytics
 - AI & Technology Solutions
 - Full Stack Development
 
@@ -274,8 +208,20 @@ I am interested in opportunities where I can combine my technical background, AI
 
 ## 🤝 Let's Connect
 
-\<p align="center">   \<a href="mailto\:zakirsameerk6\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/zakirsameerk6](https://www.linkedin.com/in/zakirsameerk6)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://zakirportfolio.vercel.app/](https://zakirportfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/zakirsameerk6">
+    <img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://zakirportfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-111111?style=for-the-badge&logo=vercel"/>
+  </a>
+  <a href="mailto:zakirsameerk6@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Send%20Email-EA4335?style=for-the-badge&logo=gmail"/>
+  </a>
+</p>
 
-\<p align="center">   ⭐ Thanks for visiting my GitHub profile!   \<br/>   Always learning, building, and exploring the intersection of Technology, AI, and Business. \</p>
+<h3 align="center">⭐ Always Learning | Always Building | Always Growing</h3>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0A66C2\&height=120\&section=footer)"/> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:6C63FF&height=120&section=footer" width="100%"/>
+</p>
